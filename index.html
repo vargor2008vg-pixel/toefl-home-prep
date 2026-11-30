@@ -139,6 +139,9 @@ body.exam nav.tabs,body.exam .lvlpick{display:none}
 .cB2{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
 .cC1,.cC2{background:color-mix(in srgb,var(--W) 16%,transparent);color:var(--W)}
 .wchip{display:inline-flex;gap:6px;align-items:center;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface2)}
+.lchk{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;color:var(--muted);cursor:pointer;white-space:nowrap;font-family:var(--font)}
+.lchk input{width:18px;height:18px;accent-color:var(--ok);margin:0}
+.lchk input:checked+span{color:var(--ok);font-weight:700}
 /* goals block (as in the original TOEFL Coach) */
 .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .tgt{display:flex;flex-direction:column;gap:6px;padding:10px;border:1px solid var(--line);border-radius:10px}
